@@ -24,7 +24,11 @@ set classpath=.;C:\Users\kanokwan.sud\Desktop\classes;%classpath%
 ```
 java demo.Hello
 ```
-
+# Git clone
+```
+git clone https://github.com/KanokwanSudleam/java-tdd-workshop.git
+cd java-tdd-worjshop
+```
 # Git for commit
 
 ```
