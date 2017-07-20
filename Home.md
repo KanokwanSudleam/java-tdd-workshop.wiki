@@ -19,7 +19,20 @@ set PATH=.;%JAVA_HOME%\bin;%PATH%
 javac -d classes hello.java
 ```
 ```
+set classpath=.;C:\Users\kanokwan.sud\Desktop\classes;%classpath%
 ```
+```
+java demo.Hello
+```
+
+# Git for commit
+
+```
+git status 
+git add .
+git status
+git commit -m "name"
+git push origin master
 ```
 
 
